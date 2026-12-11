@@ -1,0 +1,11 @@
+Julia = 1.12.4; Plots = 1.41.6
+Missing closing edge: AssertionError detected; wrong=3.0; correct=4.0
+Main optimum = 303.07887935163797
+ACO pheromone min/max = (0.0001, 10.0)
+ACO upper-bound edges = 17
+SA initial temperature = 117.78417721612183
+SA final temperature = 0.30632074450318697
+GA full generations = 156
+GA recorded generations = 157
+Extra experiments validated = 200
+Exact solver time, seconds = 0.0129373

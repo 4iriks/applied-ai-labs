@@ -1,0 +1,5 @@
+Julia 1.12.4; Plots 1.41.6
+Geometry, membership coverage, zero duration, no duplicate attempts: PASS
+Feasibility filter: zero failures for all five methods on all test scenes: PASS
+Manual exit times: 150 s and 450 s; fuzzy A=0.7, B=0.5: PASS
+Calibration/demo/test seeds are disjoint: true

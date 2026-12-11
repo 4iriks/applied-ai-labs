@@ -1,0 +1,4 @@
+method,target,first_evaluation,final_improvement_evaluation
+ACO,306.10966814515433,61,61
+GA,306.10966814515433,1370,1370
+SA,306.10966814515433,4234,4234

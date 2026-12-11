@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.julia/
+.DS_Store

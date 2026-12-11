@@ -1,0 +1,10 @@
+Julia = 1.12.4
+Variant = (id = 6, n = 15, rho = 0.35, mutation = 0.1, cooling = 0.999)
+MAP_SIZE = 100.0
+DATA_SEED = 30600
+DEMO_SEED = 40600
+EVAL_BUDGET = 6000
+N_RUNS = 10
+ACO = (ants = 30, alpha = 1.0, beta = 3.0, rho = 0.35, Q = 100.0, tau_min = 0.0001, tau_max = 10.0)
+GA = (population = 40, tournament = 3, crossover = 0.9, mutation = 0.1, elite = 2)
+SA = (cooling = 0.999, initial_acceptance = 0.8, minimum_ratio = 1.0e-6)

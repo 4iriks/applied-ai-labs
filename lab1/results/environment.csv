@@ -1,0 +1,8 @@
+parameter,value
+Julia,1.12.4
+N,128
+L,10
+train_seed,1
+test_seed,2
+train_n_per_class,500
+test_n_per_class,500

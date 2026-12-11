@@ -1,0 +1,65 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Лаба 1: полный расчёт",
+      "type": "process",
+      "command": "julia",
+      "args": [
+        "--project=${workspaceFolder}",
+        "${workspaceFolder}/lab1/lab1.jl"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "GKSwstype": "100"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Лаба 2: полный расчёт",
+      "type": "process",
+      "command": "julia",
+      "args": [
+        "--project=${workspaceFolder}",
+        "${workspaceFolder}/lab2/lab2.jl"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "GKSwstype": "100"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Лаба 3: полный расчёт",
+      "type": "process",
+      "command": "julia",
+      "args": [
+        "--project=${workspaceFolder}",
+        "${workspaceFolder}/lab3/lab3.jl"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "GKSwstype": "100"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "problemMatcher": []
+    }
+  ]
+}

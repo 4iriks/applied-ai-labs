@@ -1,0 +1,10 @@
+Julia = 1.12.4
+Configuration = (id = 6, n = 18, speed_factor = 1.0, p_high = 0.2, h_min = 3.0, h_max = 11.0, initial_radius = 0.9, seed_base = 600000)
+N_CALIB = 20
+N_TEST = 50
+USE_FILTER = true
+TIME_SCALE = 300.0
+TAU_SCALE = 0.7464853272447176
+Calibration fraction = 0.6000000000000001
+UT = [0.7 0.85 1.0; 0.3 0.5 0.7; 0.0 0.2 0.4]
+PT = [0.3 0.15 0.0; 0.6 0.5 0.3; 1.0 0.9 0.7]
